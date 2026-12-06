@@ -14,7 +14,24 @@ streamlit run app.py            # open http://localhost:8501
 Or click **Load demo data** on the dashboard of an empty database. A pre-built output is in `exports/sample_export.xlsx`.
 
 ---
-
+---
+![images](demo/b2b.PNG)
+---
+---
+![images](demo/b2b2.PNG)
+---
+---
+![images](demo/b2b3.PNG)
+---
+---
+![images](demo/b2b4.PNG)
+---
+---
+![images](demo/b2b5.PNG)
+---
+---
+![images](demo/b2b6.PNG)
+---
 ## What it does
 
 | Capability | Where | How |
