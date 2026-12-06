@@ -1,0 +1,5 @@
+streamlit>=1.36
+pandas>=2.0
+openpyxl>=3.1
+altair>=5.0
+dnspython>=2.4   # optional: enables MX-record checks (python cli.py validate --mx)
